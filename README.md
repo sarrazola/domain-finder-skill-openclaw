@@ -1,4 +1,5 @@
 # domain-finder (openclaw skill)
+<img width="1024" height="585" alt="image" src="https://github.com/user-attachments/assets/97338058-c4d1-4624-92b1-18f0f26af9f0" />
 
 check domain availability via `whois`, without opening registrar sites.
 
